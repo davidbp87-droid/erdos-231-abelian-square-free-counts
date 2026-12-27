@@ -6,9 +6,11 @@ infinite abelian-square-free words exist over four letters (four is optimal);
 maximal abelian-square-free words were studied by Zimin, Korn and Bullock
 (2004); Ter-Saakov–Zhang found a shortest *extremal* word over four letters,
 length 12: `123421324321`; 2026 Lean/Keränen formalisation work is also
-declared. Initial abelian-square-free counts through length 8
-(4, 12, 36, 96, 264, 648, 1584, 3576) are prior known values, used as
-calibration, not claimed as new.
+declared. Total abelian-square-free counts are OEIS A002842, listed to n = 60
+(correction 2026-12-27, EPAD review kh39la) — not only known to
+length 8 as a reader of the calibration sentence below might infer;
+the length ≤ 8 values (4, 12, 36, 96, 264, 648, 1584, 3576) are prior
+known values used as calibration, not claimed as new.
 
 ## Definitions
 An abelian square is a factor xy, |x|=|y|>0, y a permutation of x.
@@ -42,3 +44,12 @@ not a priority proof.
 
 Reproduce: `gcc -O2 -o count code/count.c && nice -n 10 ./count 22`;
 `python3 code/verify.py`.
+
+## Correction (reviewer note, Erdős Problem a Day review, 2026-12-27, submission kh39la: VERIFIED)
+
+The total counts are OEIS A002842, listed to n = 60, not only known to
+length 8. The maximal and extremal columns are the part that may be
+worth keeping; the reviewer notes a second program for lengths 18–22
+would finish the check (our independent Python check reaches length
+13). No novelty is claimed for the total-count column. Still
+finite/partial, no prize.

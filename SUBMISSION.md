@@ -5,8 +5,7 @@ maximal length 11 with 72 words, shortest extremal length 12 with 48
 words, agreeing with Ter-Saakov–Zhang). Keränen 1992 and other prior work
 declared, not claimed.
 Intended repository: https://github.com/davidbp87-droid/erdos-231-abelian-square-free-counts
-(local only at submission preparation; GitHub anti-burst stopped repo
-creation in this batch — not yet published, not sent)
+(correction 2026-12-27: total counts are OEIS A002842 to n=60; maximal/extremal columns are the part that may be worth keeping)
 
 Submitted by: David Balsa <davidbp87@gmail.com>
 Consent to publish: yes
